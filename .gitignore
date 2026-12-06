@@ -1,0 +1,10 @@
+# course material + personal details, not part of the submission repo
+Student-group-details.txt
+*.pdf
+!raw_pdfs/.gitkeep
+
+# generated when the notebook runs (big files)
+raw_pdfs/*.pdf
+outputs/qlora_adapter_b/
+.ipynb_checkpoints/
+__pycache__/
